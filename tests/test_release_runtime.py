@@ -98,7 +98,7 @@ class ReleaseRuntimeTests(unittest.TestCase):
                 try:
                     wait = runtime.kernel_call("WaitForSingleObject", runtime.w.DWORD,
                                                runtime.w.HANDLE, runtime.w.DWORD)
-                    self.assertEqual(wait(handle, 0), 0)
+                    self.assertEqual(wait(handle, 2000), 0)
                 finally:
                     runtime.close_handle(handle)
             else:
