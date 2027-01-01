@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+/awig-seed/awig-seed.o
+/verified-win64/
+/authenticated.json
+/continuity.json

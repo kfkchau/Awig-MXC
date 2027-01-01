@@ -1,0 +1,5 @@
+# Preserve pinned inputs and corresponding source bytes.
+/awig-seed/** -text
+/demo/inputs.zip -text
+/demo/native-frames.json -text
+/host/v01/client.c -text

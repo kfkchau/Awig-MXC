@@ -1,0 +1,30 @@
+{
+  "schema": "awig.mxc-dependencies/1",
+  "core": {
+    "repository": "https://github.com/kfkchau/Awig-Seed",
+    "source_revision": "94fa66065393498b3996cb6f25c6bdcdb73759dd",
+    "wire_schema": "awig.windows-bridge/1"
+  },
+  "validation": {
+    "client_sha256": "6fcfc8fdfe2660fe162a9c74291bcbfea95bfe9d662c4f423a637724aef429a6",
+    "pilot_receipt_sha256": "0655eda67216cefa50e82d7e2e20cacc475794b9901163fc3ac2652183e8895a",
+    "result_schema": "awig.authenticated-clients/2"
+  },
+  "mxc": {
+    "repository": "https://github.com/microsoft/mxc",
+    "version": "v1.3.0",
+    "source_revision": "6ed7dd96129b1acce9abcf612a353e5ef93cf20c",
+    "asset": "https://github.com/microsoft/mxc/releases/download/v1.3.0/mxc-release-binaries.zip",
+    "asset_sha256": "229db137ec54987938974f287680d406e8e0e76633141b220847ee4e1961c596",
+    "member": "x64/wxc-exec.exe",
+    "member_sha256": "99d697f3a29b16432ed6e53b339302acb554cf7750526a9815416e4311bc1bb5",
+    "policy": "1.0.0"
+  },
+  "demo": {
+    "member": "demo/inputs.zip",
+    "sha256": "893d1d65b2865a3be11bd256d6600069d0a28f1f2cced21bacf4db83b9d36090",
+    "frames": "demo/native-frames.json",
+    "frames_sha256": "cb8fdc47f88e912e4ccb74aa9d6394a58488613a67777cf317d10dcb08eddc1f",
+    "source_revision": "94fa66065393498b3996cb6f25c6bdcdb73759dd"
+  }
+}
